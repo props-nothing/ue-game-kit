@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.1",
+  "FriendlyName": "Game Kit MCP Checks",
+  "EditorOnly": true,
+  "EnabledByDefault": false,
+  "CanContainContent": true,
+  "Plugins": [
+    {"Name": "PythonScriptPlugin", "Enabled": true},
+    {"Name": "ToolsetRegistry", "Enabled": true}
+  ]
+}

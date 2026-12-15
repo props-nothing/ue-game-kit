@@ -1,0 +1,15 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+*.sln
+*.xcworkspace/
+*.xcodeproj/
+*.VC.db
+*.blend[0-9]*
+.DS_Store
+__pycache__/
+.env
+.env.*
